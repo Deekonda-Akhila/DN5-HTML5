@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Registration</title>
+  <style>
+    form { width: 400px; margin: 20px; }
+    input, select, textarea { width: 100%; margin: 8px 0; padding: 8px; }
+    button { background: blue; color: white; padding: 10px; }
+  </style>
+</head>
+<body>
+  <h2>Event Registration</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required autofocus>
+    <input type="email" placeholder="Your Email" required>
+    <input type="date" required>
+    <select>
+      <option>Music Fest</option>
+      <option>Food Fair</option>
+      <option>Sports Day</option>
+    </select>
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit" onclick="document.getElementById('msg').value='Registered Successfully!'">
+      Submit
+    </button>
+    <output id="msg"></output>
+  </form>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Video</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f0f0f0;
+    }
+
+    h2 {
+      color: darkblue;
+    }
+
+    .video-container {
+      background-color: white;
+      padding: 20px;
+      width: 450px;
+      border-radius: 10px;
+      box-shadow: 2px 2px 10px gray;
+    }
+
+    video {
+      border: 3px solid darkblue;
+      border-radius: 8px;
+    }
+
+    #vmsg {
+      color: green;
+      font-weight: bold;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Event Promo Video</h2>
+
+  <div class="video-container">
+
+    <video 
+      width="400" 
+      controls
+      oncanplay="document.getElementById('vmsg').innerText='✅ Video ready to play!'">
+      
+      <!-- Free working online video -->
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+      
+      Your browser does not support video.
+    </video>
+
+    <p id="vmsg">⏳ Loading video...</p>
+
+  </div>
+
+  <script>
+    window.onbeforeunload = function() {
+      return "Are you sure you want to leave?";
+    }
+  </script>
+
+</body>
+</html>

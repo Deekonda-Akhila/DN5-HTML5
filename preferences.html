@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Preferences</title>
+</head>
+<body>
+  <h2>Save Your Event Preference</h2>
+
+  <select id="eventType">
+    <option>Music Fest</option>
+    <option>Food Fair</option>
+    <option>Sports Day</option>
+  </select>
+  <button onclick="savePreference()">Save Preference</button>
+  <button onclick="clearPreference()">Clear Preferences</button>
+
+  <script>
+    // Load saved preference on page load
+    window.onload = function() {
+      let saved = localStorage.getItem('eventType');
+      if(saved) {
+        document.getElementById('eventType').value = saved;
+      }
+    }
+
+    function savePreference() {
+      let val = document.getElementById('eventType').value;
+      localStorage.setItem('eventType', val);
+      alert('Preference Saved!');
+    }
+
+    function clearPreference() {
+      localStorage.clear();
+      sessionStorage.clear();
+      alert('Preferences Cleared!');
+    }
+  </script>
+</body>
+</html>

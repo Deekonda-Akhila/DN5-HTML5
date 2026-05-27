@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback</title>
+</head>
+<body>
+  <h2>Event Feedback</h2>
+
+  <!-- onblur phone validation -->
+  <input type="text" id="phone" placeholder="Phone Number"
+    onblur="if(this.value.length!=10){alert('Enter valid 10 digit number')}">
+
+  <!-- onchange dropdown -->
+  <select onchange="document.getElementById('fee').innerText='Fee: Rs.'+this.value">
+    <option value="100">Music Fest</option>
+    <option value="50">Food Fair</option>
+    <option value="0">Sports Day</option>
+  </select>
+  <p id="fee"></p>
+
+  <!-- onclick button -->
+  <button onclick="alert('Form Submitted!')">Submit</button>
+
+  <!-- ondblclick image enlarge -->
+  <img src="https://picsum.photos/100/100?random=1" id="img1" width="100"
+    ondblclick="document.getElementById('img1').width=300">
+
+  <!-- key events character count -->
+  <textarea onkeyup="document.getElementById('count').innerText='Characters: '+this.value.length"
+    placeholder="Your feedback"></textarea>
+  <p id="count">Characters: 0</p>
+
+</body>
+</html>
